@@ -6,7 +6,8 @@ function Homes() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/properties")
+   // fetch("http://localhost:5000/api/properties")
+    fetch(`${import.meta.env.VITE_API_URL}/api/properties`)
       .then((response) => response.json())
       .then((data) => {
         setProperties(data);

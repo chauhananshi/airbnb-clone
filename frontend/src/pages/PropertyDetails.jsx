@@ -58,7 +58,8 @@ function PropertyDetails() {
 });
 
       const response = await axios.post(
-        "http://localhost:5000/api/bookings",
+       `${import.meta.env.VITE_API_URL}/api/bookings`,
+       
         {
           user_id: user.id,
           property_id: property.id,
