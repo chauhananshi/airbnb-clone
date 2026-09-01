@@ -24,3 +24,8 @@ dist-ssr
 *.sw?
 frontend/.env
 backend/.env
+
+
+node_modules
+dist
+.env

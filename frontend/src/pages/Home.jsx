@@ -21,7 +21,8 @@ function Home() {
   useEffect(() => {
     console.log("Fetching properties...");
 
-    fetch("http://localhost:5000/api/properties")
+   // fetch("http://localhost:5000/api/properties")
+   fetch(`${import.meta.env.VITE_API_URL}/api/properties`)
       .then((response) => {
         console.log("API status:", response.status);
 
